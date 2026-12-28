@@ -9,7 +9,7 @@ Now: Product Director at Acies LLP, Mumbai. Before that: Morgan Stanley, Credit 
 ## Featured projects
 
 ### [Saarthi ClinicOS](https://github.com/clinicosind/Clinic_OS)
-Bookings, consultation notes and follow-ups for clinics in India, in English and Hindi. Staff approve every booking and doctors sign every note.
+Bookings, consultation notes and follow-ups for clinics in India, in English and Hindi. Staff approve every booking and doctors sign every note. Built with my teammate [kadeep47](https://github.com/kadeep47).
 [Live site](https://saarthi-clinic-os.vercel.app) · [Product requirements](https://github.com/clinicosind/Clinic_OS/blob/main/docs/PRD.md)
 
 ### [Product Judgement Challenge](https://github.com/anandabhi25/PM_competence_Test)
