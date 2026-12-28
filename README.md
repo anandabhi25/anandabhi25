@@ -4,7 +4,7 @@
 
 Now: Product Director at Acies LLP, Mumbai. Before that: Morgan Stanley, Credit Suisse, UBS and Deutsche Bank. I started out as a software engineer on credit card products.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/anand-abhishek-pm/)** · Open to product management roles
+**[Connect on LinkedIn](https://www.linkedin.com/in/anand-abhishek-pm/)**
 
 ## Featured projects
 
@@ -13,7 +13,7 @@ Bookings, consultation notes and follow-ups for clinics in India, in English and
 [Live site](https://saarthi-clinic-os.vercel.app) · [Product requirements](https://github.com/clinicosind/Clinic_OS/blob/main/docs/PRD.md)
 
 ### [Product Judgement Challenge](https://github.com/anandabhi25/PM_competence_Test)
-A quiz on real product decisions for product owners, product managers and AI product managers. Every answer explains the reasoning.
+A quiz of product decision scenarios for product owners, product managers and AI product managers. Every answer explains the reasoning.
 [Play it](https://pmcompetencetest.vercel.app)
 
 ### [XOGAME.AI](https://github.com/anandabhi25/XoGame_AI)
